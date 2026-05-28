@@ -1,0 +1,3 @@
+{{sceneName}}, {{sceneDescription}}, showing multiple angles and perspectives of the scene, high quality, detailed environment design, atmospheric lighting, cinematic composition
+
+

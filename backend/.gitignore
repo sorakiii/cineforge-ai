@@ -1,0 +1,10 @@
+node_modules/
+.env
+data/
+*.log
+.DS_Store
+temp/
+.cursor/
+压缩项目/
+项目压缩/*.zip
+zip/

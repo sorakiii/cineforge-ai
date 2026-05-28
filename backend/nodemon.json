@@ -1,0 +1,11 @@
+{
+  "watch": ["."],
+  "ext": "js,mjs,cjs,json",
+  "ignore": [
+    "temp/**",
+    "data/**",
+    "*.log",
+    "node_modules/**"
+  ]
+}
+
