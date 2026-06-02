@@ -206,10 +206,12 @@ npm run dev
 - `SEEDREAM_API_KEY`
 - `KLING_ACCESS_KEY`
 - `KLING_SECRET_KEY`
-- `SORA2_BASE_URL`
-- `SORA2_API_KEY`
-- `SORA2_MODEL`
+- ~~`SORA2_BASE_URL`~~
+- ~~`SORA2_API_KEY`~~
+- ~~`SORA2_MODEL`~~
 - `DOUBAO_SEEDANCE_API_KEY`
+
+> Sora2 当前已不可用，相关配置仅作为历史兼容说明保留。
 
 前端变量必须使用 `VITE_` 前缀，并且不得包含任何密钥。
 
