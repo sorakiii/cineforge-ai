@@ -162,8 +162,8 @@ flowchart LR
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/sorakiii/心流短剧.git
-cd 心流短剧
+git clone https://github.com/sorakiii/xinliu-short-drama.git
+cd xinliu-short-drama
 ```
 
 ### 2. 配置环境变量
