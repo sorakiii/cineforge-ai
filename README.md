@@ -9,8 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="http://short-series.web.qrqy.net/projects/5726f667-2ee2-4b47-8b73-93a10ef7b09b?tab=videos">在线体验</a>
-  ·
   <a href="#功能指南">功能截图</a>
   ·
   <a href="#快速开始">快速开始</a>
