@@ -1,7 +1,7 @@
 {
-  "name": "script-to-video-backend",
+  "name": "xinliu-short-drama-backend",
   "version": "1.0.0",
-  "description": "剧本到视频生成后端服务",
+  "description": "心流短剧后端服务",
   "type": "module",
   "main": "server.js",
   "scripts": {

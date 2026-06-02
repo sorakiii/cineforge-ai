@@ -1,7 +1,7 @@
-# 心流造物短剧平台
+# 心流短剧
 
 <p align="center">
-  <img src="./docs/assets/readme-hero.svg" alt="心流造物短剧平台" width="100%" />
+  <img src="./docs/assets/readme-hero.svg" alt="心流短剧" width="100%" />
 </p>
 
 <p align="center">
@@ -40,9 +40,9 @@
 
 ## 平台介绍
 
-**心流造物短剧平台**面向短剧、微短剧、影视预演和 AI 视频创作场景，提供从剧本文本到可视化镜头生产的工作台能力。平台围绕“剧本理解、视觉资产、分镜拆解、画面生成、视频制作”构建创作流程，帮助创作者、导演、制片团队和内容运营团队把传统依赖人工拆解的前期工作，转化为更结构化、更可复用、更易协作的 AI 生产流程。
+**心流短剧**面向短剧、微短剧、影视预演和 AI 视频创作场景，提供从剧本文本到可视化镜头生产的工作台能力。平台围绕“剧本理解、视觉资产、分镜拆解、画面生成、视频制作”构建创作流程，帮助创作者、导演、制片团队和内容运营团队把传统依赖人工拆解的前期工作，转化为更结构化、更可复用、更易协作的 AI 生产流程。
 
-在心流造物短剧平台中，用户可以上传剧本并进行解析，系统会围绕场次、人物、场景、道具、空间关系、分镜脚本和视觉渲染等内容形成可管理的生产资产。创作团队可以在同一个项目空间中持续完善角色设定、场景设定、镜头语言和定帧画面，并进一步推进到视频生成阶段。
+在心流短剧中，用户可以上传剧本并进行解析，系统会围绕场次、人物、场景、道具、空间关系、分镜脚本和视觉渲染等内容形成可管理的生产资产。创作团队可以在同一个项目空间中持续完善角色设定、场景设定、镜头语言和定帧画面，并进一步推进到视频生成阶段。
 
 ## 平台价值
 
@@ -86,7 +86,7 @@ flowchart LR
 
 ![项目列表](./docs/assets/screenshots/01-project-list.png)
 
-进入心流造物短剧平台后，用户可以在“我的项目”中查看已有短剧项目，并创建新项目。每个项目对应一部短剧或一个剧集单元，项目内独立管理剧本、资产、分镜和生成任务。
+进入心流短剧后，用户可以在“我的项目”中查看已有短剧项目，并创建新项目。每个项目对应一部短剧或一个剧集单元，项目内独立管理剧本、资产、分镜和生成任务。
 
 ### 2. 上传剧本
 
@@ -162,8 +162,8 @@ flowchart LR
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/sorakiii/cineforge-ai.git
-cd cineforge-ai
+git clone https://github.com/sorakiii/心流短剧.git
+cd 心流短剧
 ```
 
 ### 2. 配置环境变量
@@ -224,11 +224,11 @@ npm run dev
 
 ## 项目状态
 
-心流造物短剧平台目前已完成项目管理、剧本上传与解析、人物库、场景库、道具库、分镜制作、定帧延展、视频生成和主题切换等核心能力，适合用于 AI 短剧制作流程展示、产品演示和团队内部创作生产。
+心流短剧目前已完成项目管理、剧本上传与解析、人物库、场景库、道具库、分镜制作、定帧延展、视频生成和主题切换等核心能力，适合用于 AI 短剧制作流程展示、产品演示和团队内部创作生产。
 
 ## English Overview
 
-**Xinliu Creation Short Series Platform** is an AI-powered production workspace for short-form drama. It connects script parsing, character and scene asset libraries, storyboard production, keyframe extension, and video generation into one end-to-end workflow.
+**Xinliu Short Drama** is an AI-powered production workspace for short-form drama. It connects script parsing, character and scene asset libraries, storyboard production, keyframe extension, and video generation into one end-to-end workflow.
 
 The platform is designed for short-form drama, micro-drama, film previsualization, and AI video production teams. It turns scripts into structured production assets, helping creators move from raw text to visual planning, shot design, keyframe generation, and video creation within a single project workspace.
 
